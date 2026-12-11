@@ -1,0 +1,1 @@
+export function resetDemoStorage(){if(typeof window!=="undefined"){Object.keys(window.localStorage).filter(key=>key.startsWith("fieldsuite-demo-")).forEach(key=>window.localStorage.removeItem(key));window.location.reload();}}

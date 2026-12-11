@@ -1,0 +1,2 @@
+import { Inbox } from "lucide-react";
+export default function EmptyState({title="Nothing here yet",description="Add a record to get started."}){return <div className="card p-10 text-center"><div className="mx-auto h-11 w-11 rounded-xl bg-slate-100 text-slate-500 grid place-items-center"><Inbox size={20}/></div><h3 className="font-bold text-slate-800 mt-3">{title}</h3><p className="text-xs text-slate-400 mt-1">{description}</p></div>}

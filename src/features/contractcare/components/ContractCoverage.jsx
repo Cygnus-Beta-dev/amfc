@@ -1,0 +1,1 @@
+export default function ContractCoverage({completed=2,total=4}){const percent=total?Math.round(completed/total*100):0;return <div><div className="flex justify-between text-xs mb-2"><span className="text-slate-500">Service visits used</span><b>{completed} / {total}</b></div><div className="progress"><span style={{width:`${percent}%`,background:"#0f8b7d"}}/></div></div>}

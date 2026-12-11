@@ -1,0 +1,1 @@
+export default function PageHeader({title,description,actions}) { return <div className="flex flex-wrap justify-between items-end gap-4 mb-6"><div><h1 className="page-title">{title}</h1><p className="page-subtitle">{description}</p></div>{actions&&<div className="flex gap-2 page-actions">{actions}</div>}</div>; }

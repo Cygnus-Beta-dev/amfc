@@ -1,0 +1,3 @@
+"use client";
+import { Search } from "lucide-react";
+export default function SearchFilter({query,onQueryChange,status,statuses,onStatusChange,placeholder="Search records..."}){return <div className="flex flex-wrap gap-2"><div className="relative"><Search size={14} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"/><input className="field pl-9 w-[190px]" value={query} onChange={e=>onQueryChange(e.target.value)} placeholder={placeholder}/></div><select className="field w-[150px]" value={status} onChange={e=>onStatusChange(e.target.value)}><option>All statuses</option>{statuses.map(s=><option key={s}>{s}</option>)}</select></div>}

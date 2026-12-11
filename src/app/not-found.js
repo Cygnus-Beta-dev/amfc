@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <main className="min-h-screen grid place-items-center bg-slate-50"><div className="text-center"><div className="text-5xl font-black text-slate-300">404</div><h1 className="text-xl font-bold mt-3">Page not found</h1><p className="text-sm text-slate-500 mt-2">This demo screen does not exist.</p><Link href="/" className="inline-block mt-5 text-sm font-bold text-blue-600">Back to product selection</Link></div></main>}

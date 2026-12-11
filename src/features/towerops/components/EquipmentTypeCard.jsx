@@ -1,0 +1,3 @@
+import { BatteryCharging,RadioTower,Thermometer } from "lucide-react";
+const icons={DG:RadioTower,AC:Thermometer,UPS:BatteryCharging};
+export default function EquipmentTypeCard({type="DG",value="Operational",detail="Last inspected 08 Dec 2026"}){const Icon=icons[type]||RadioTower;return <div className="card p-4"><div className="flex items-center justify-between"><span className="text-xs font-bold text-slate-500">{type} equipment</span><Icon size={18} className="text-amber-700"/></div><div className="text-base font-extrabold mt-3">{value}</div><div className="text-[10px] text-slate-400 mt-1">{detail}</div></div>}

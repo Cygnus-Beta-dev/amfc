@@ -1,0 +1,1 @@
+export const inspectionFields={DG:["runningHours","dieselLevel","oilLevel","batteryCondition"],AC:["runningStatus","temperature","coolingCondition","filterCondition"],UPS:["inputVoltage","outputVoltage","batteryCondition","alarmStatus"]};
